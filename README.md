@@ -54,10 +54,8 @@ Berikut merupakan dokumentasi tampilan beberapa komponen utama aplikasi SiagaApi
 
 Halaman Beranda merupakan tampilan awal aplikasi yang memberikan pengenalan mengenai SiagaApi serta akses menuju fitur-fitur utama.
 
-![Halaman Beranda](screenshot/beranda.jpg)
-
 <p align="center">
-  <img src="screenshot/beranda.png" width="300" alt="Halaman Beranda SiagaApi">
+  <img src="screenshot/beranda.jpg" width="300" alt="Halaman Beranda SiagaApi">
 </p>
 
 ### 5.2 Halaman Peta Lokasi
