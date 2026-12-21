@@ -56,6 +56,10 @@ Halaman Beranda merupakan tampilan awal aplikasi yang memberikan pengenalan meng
 
 ![Halaman Beranda](screenshot/beranda.jpg)
 
+<p align="center">
+  <img src="screenshot/beranda.png" width="300" alt="Halaman Beranda SiagaApi">
+</p>
+
 ### 5.2 Halaman Peta Lokasi
 
 Halaman Peta Lokasi menampilkan persebaran objek hidran, sumber air, dan gang sempit dalam bentuk peta interaktif. Pengguna dapat melihat lokasi, menggunakan GPS, serta memilih tampilan peta jalan atau citra satelit.
