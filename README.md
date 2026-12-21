@@ -41,11 +41,10 @@ Pengembangan aplikasi SiagaApi memanfaatkan beberapa teknologi dan perangkat lun
 
 Data yang digunakan dalam pengembangan aplikasi SiagaApi berasal dari beberapa sumber berikut.
 
-1. **Survei Lapangan:** Data spasial dan atribut mengenai lokasi hidran, sumber air alternatif, serta gang atau akses jalan sempit yang diperoleh melalui kegiatan survei dan akuisisi data lapangan.
-2. **GPS Perangkat:** Data koordinat geografis berupa lintang (latitude) dan bujur (longitude) yang diperoleh melalui fitur lokasi pada perangkat pengguna untuk mendukung penentuan posisi dan pencatatan titik lokasi.
-3. **OpenStreetMap (OSM):** Digunakan sebagai sumber data peta dasar jalan untuk memberikan informasi geografis dan orientasi lokasi.
-4. **Esri World Imagery:** Digunakan sebagai sumber citra satelit untuk memberikan gambaran kondisi permukaan bumi secara visual.
-5. **Firebase Firestore:** Digunakan sebagai basis data daring untuk menyimpan dan mengelola informasi titik lokasi yang dimasukkan ke dalam aplikasi.
+1. **GPS Perangkat:** Data koordinat geografis berupa lintang (latitude) dan bujur (longitude) yang diperoleh melalui fitur lokasi pada perangkat pengguna untuk mendukung penentuan posisi dan pencatatan titik lokasi.
+2. **OpenStreetMap (OSM):** Digunakan sebagai sumber data peta dasar jalan untuk memberikan informasi geografis dan orientasi lokasi.
+3. **Esri World Imagery:** Digunakan sebagai sumber citra satelit untuk memberikan gambaran kondisi permukaan bumi secara visual.
+4. **Firebase Firestore:** Digunakan sebagai basis data daring untuk menyimpan dan mengelola informasi titik lokasi yang dimasukkan ke dalam aplikasi.
 
 ## 5. Tangkapan Layar Komponen Penting Produk
 
