@@ -62,25 +62,33 @@ Halaman Beranda merupakan tampilan awal aplikasi yang memberikan pengenalan meng
 
 Halaman Peta Lokasi menampilkan persebaran objek hidran, sumber air, dan gang sempit dalam bentuk peta interaktif. Pengguna dapat melihat lokasi, menggunakan GPS, serta memilih tampilan peta jalan atau citra satelit.
 
-![Halaman Peta Lokasi](screenshot/peta.jpg)
+<p align="center">
+  <img src="screenshot/peta.jpg" width="200" alt="Halaman Peta SiagaApi">
+</p>
 
 ### 5.3 Halaman Daftar Lokasi
 
 Halaman Daftar Lokasi menyajikan informasi lokasi yang telah tersimpan berdasarkan jenis objek sehingga pengguna dapat melihat dan mengelola data dengan lebih mudah.
 
-![Halaman Daftar Lokasi](screenshot/daftar.jpg)
+<p align="center">
+  <img src="screenshot/daftar.jpg" width="200" alt="Halaman Daftar Lokasi SiagaApi">
+</p>
 
 ### 5.4 Halaman Formulir Titik
 
 Formulir Titik digunakan untuk menambahkan maupun mengubah informasi objek, seperti nama lokasi, jenis objek, catatan, dan koordinat geografis.
 
-![Formulir Titik](screenshot/tambahtitik.jpg)
+<p align="center">
+  <img src="screenshot/tambahtitik.jpg" width="200" alt="Halaman Tambah Titik SiagaApi">
+</p>
 
 ### 5.5 Halaman Panduan
 
 Halaman Panduan berisi informasi dan petunjuk penggunaan aplikasi untuk membantu pengguna memahami fungsi setiap fitur yang tersedia.
 
-![Halaman Panduan](screenshot/panduan.jpg)
+<p align="center">
+  <img src="screenshot/panduan.jpg" width="200" alt="Halaman Panduan SiagaApi">
+</p>
 
 ---
 
